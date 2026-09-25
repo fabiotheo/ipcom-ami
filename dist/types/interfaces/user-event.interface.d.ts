@@ -11,8 +11,8 @@ export interface I_UserEvent {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     UserEvent: string;
 }
 //# sourceMappingURL=user-event.interface.d.ts.map

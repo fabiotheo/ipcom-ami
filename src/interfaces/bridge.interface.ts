@@ -41,10 +41,10 @@ export interface I_BridgeEnter {
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8
-  Uniqueid: number; //'1527245698.556770',  1527245675.556769
+  Uniqueid: string; //'1527245698.556770',  1527245675.556769
   //Uniqueid of the oldest channel associated with this channel.
-  Linkedid: number; //'1527245675.556769'   1527245675.556769
-  SwapUniqueid: number;
+  Linkedid: string; //'1527245675.556769'   1527245675.556769
+  SwapUniqueid: string;
 }
 
 export interface I_BridgeCreate {
@@ -106,10 +106,10 @@ export interface I_BridgeLeave {
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8
-  Uniqueid: number; //'1527245698.556770',  1527245675.556769
+  Uniqueid: string; //'1527245698.556770',  1527245675.556769
   //Uniqueid of the oldest channel associated with this channel.
-  Linkedid: number; //'1527245675.556769'   1527245675.556769
-  SwapUniqueid?: number;
+  Linkedid: string; //'1527245675.556769'   1527245675.556769
+  SwapUniqueid?: string;
 }
 
 export interface I_BridgeDestroy {
@@ -193,9 +193,9 @@ export interface I_BridgeInfoChannel {
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8
-  Uniqueid: number; //'1527245698.556770',  1527245675.556769
+  Uniqueid: string; //'1527245698.556770',  1527245675.556769
   //Uniqueid of the oldest channel associated with this channel.
-  Linkedid: number; //'1527245675.556769'   1527245675.556769
+  Linkedid: string; //'1527245675.556769'   1527245675.556769
 }
 
 export interface I_BridgeListComplete {

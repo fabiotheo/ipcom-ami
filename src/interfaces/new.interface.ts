@@ -14,8 +14,8 @@ export interface I_NewChannel {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527247326.556790
-  Linkedid: number; // 1527247326.556790
+  Uniqueid: string; // 1527247326.556790
+  Linkedid: string; // 1527247326.556790
 }
 
 //Raised when a channel's state changes.
@@ -34,8 +34,8 @@ export interface I_NewState {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527247326.556790
-  Linkedid: number; // 1527247326.556790
+  Uniqueid: string; // 1527247326.556790
+  Linkedid: string; // 1527247326.556790
 }
 
 //Raised when a channel's connected line information is changed.
@@ -54,8 +54,8 @@ export interface I_NewConnectedLine {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527247326.556790
-  Linkedid: number; // 1527247326.556790
+  Uniqueid: string; // 1527247326.556790
+  Linkedid: string; // 1527247326.556790
 }
 
 //Raised when a channel enters a new context, extension, priority.
@@ -72,8 +72,8 @@ export interface I_NewExten {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527247326.556790
-  Linkedid: number; // 1527247326.556790
+  Uniqueid: string; // 1527247326.556790
+  Linkedid: string; // 1527247326.556790
   // Deprecated in 12, but kept for backward compatability. Please use 'Exten' instead.
   Extension: string;
   //The application about to be executed

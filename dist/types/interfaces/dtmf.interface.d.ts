@@ -11,8 +11,8 @@ export interface I_DTMFBegin {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     Digit: string;
     Direction: 'Received' | 'Sent';
 }
@@ -29,8 +29,8 @@ export interface I_DTMFEnd {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     Digit: string;
     DurationMs: number;
     Direction: 'Received' | 'Sent';

@@ -13,8 +13,8 @@ export interface I_HangupRequest {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
 }
 export interface I_Hangup {
     Event: string;
@@ -31,8 +31,8 @@ export interface I_Hangup {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
 }
 export interface I_DualHangup {
     hangup: I_Hangup | null;

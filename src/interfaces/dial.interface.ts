@@ -12,8 +12,8 @@ export interface I_DialBegin {
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
-  Uniqueid: number; // 1528262325.580184
-  Linkedid: number; // 1528262325.580183
+  Uniqueid: string; // 1528262325.580184
+  Linkedid: string; // 1528262325.580183
 
   DestChannel: string; //'IAX2/aster-25872'
   DestChannelState: number; // 5
@@ -27,8 +27,8 @@ export interface I_DialBegin {
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1
-  DestUniqueid: number; // 1528262348.580187
-  DestLinkedid: number; // 1528262325.580183'
+  DestUniqueid: string; // 1528262348.580187
+  DestLinkedid: string; // 1528262325.580183'
   DialStatus: string; //'RINGING'
 }
 export interface I_DialEnd {
@@ -45,8 +45,8 @@ export interface I_DialEnd {
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
-  Uniqueid: number; // 1528262325.580184
-  Linkedid: number; // 1528262325.580183
+  Uniqueid: string; // 1528262325.580184
+  Linkedid: string; // 1528262325.580183
 
   DestChannel: string; //'IAX2/aster-25872'
   DestChannelState: number; // 5
@@ -60,8 +60,8 @@ export interface I_DialEnd {
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1
-  DestUniqueid: number; // 1528262348.580187
-  DestLinkedid: number; // 1528262325.580183'
+  DestUniqueid: string; // 1528262348.580187
+  DestLinkedid: string; // 1528262325.580183'
   DialStatus: string; //'RINGING'
 }
 export interface I_DialState {
@@ -78,8 +78,8 @@ export interface I_DialState {
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
-  Uniqueid: number; // 1528262325.580184
-  Linkedid: number; // 1528262325.580183
+  Uniqueid: string; // 1528262325.580184
+  Linkedid: string; // 1528262325.580183
 
   DestChannel: string; //'IAX2/aster-25872'
   DestChannelState: number; // 5
@@ -93,7 +93,7 @@ export interface I_DialState {
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1
-  DestUniqueid: number; // 1528262348.580187
-  DestLinkedid: number; // 1528262325.580183'
+  DestUniqueid: string; // 1528262348.580187
+  DestLinkedid: string; // 1528262325.580183'
   DialStatus: string; //'RINGING'
 }

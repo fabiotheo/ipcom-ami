@@ -57,6 +57,10 @@ export const RESEND_TIMEOUT: number = 3;
 export const HEARTBEAT_INTERVAL: number = 2;
 export const MAX_RECONNECT_COUNT: number = 10;
 
+// Ids de canal (Uniqueid, Linkedid, DestUniqueid, UniqueID do Cdr...) ficam como texto:
+// "1789678349.73730" convertido para número perde o zero do fim.
+export const ID_FIELD_PATTERN: RegExp = /(uniqueid|linkedid)$/i;
+
 export const _eAMI_EVENTS = {
   CONNECT: 'connect',
   DO_RECONNECT: 'do_reconnect',

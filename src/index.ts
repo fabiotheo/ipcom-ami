@@ -5,6 +5,7 @@ import {
   DEFAULT_PORT,
   END,
   HEARTBEAT_INTERVAL,
+  ID_FIELD_PATTERN,
   MAX_RECONNECT_COUNT,
   RESEND_TIMEOUT,
   _AMI_EVENTS,
@@ -629,7 +630,7 @@ export class eAmi {
           continue;
         }
 
-        const valueNumber = _toNumber(value);
+        const valueNumber = ID_FIELD_PATTERN.test(key) ? undefined : _toNumber(value);
         if (
           valueNumber !== undefined &&
           _isFinite(valueNumber) &&

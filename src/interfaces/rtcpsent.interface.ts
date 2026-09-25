@@ -14,8 +14,8 @@ export interface I_RTCPSent {
   Context: string; //'callcenter',
   Exten: number; //891*****387,
   Priority: number; //1,
-  Uniqueid: number; //1528531544.589918,
-  Linkedid: number; //1528531521.589916,
+  Uniqueid: string; //1528531544.589918,
+  Linkedid: string; //1528531521.589916,
   To: string; //'10.0.12.47:15001',
   //The address the report was received from.
   From: string; //'10.0.14.33:18539',
@@ -67,8 +67,8 @@ export interface I_RTCPReceived {
   Context: string; //'callcenter',
   Exten: number; //891*****387,
   Priority: number; //3,
-  Uniqueid: number; //1528532694.589938,
-  Linkedid: number; //1528532694.589938,
+  Uniqueid: string; //1528532694.589938,
+  Linkedid: string; //1528532694.589938,
   To: string; //'10.0.14.33:18539',
   //The address the report was received from.
   From: string; //'10.0.12.47:15001',

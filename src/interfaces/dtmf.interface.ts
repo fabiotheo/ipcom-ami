@@ -11,8 +11,8 @@ export interface I_DTMFBegin {
   Context: string;
   Exten: number;
   Priority: number;
-  Uniqueid: number;
-  Linkedid: number;
+  Uniqueid: string;
+  Linkedid: string;
   //DTMF digit received or transmitted (0-9, A-E, # or *
   Digit: string;
   Direction: 'Received' | 'Sent';
@@ -30,8 +30,8 @@ export interface I_DTMFEnd {
   Context: string;
   Exten: number;
   Priority: number;
-  Uniqueid: number;
-  Linkedid: number;
+  Uniqueid: string;
+  Linkedid: string;
   //DTMF digit received or transmitted (0-9, A-E, # or *
   Digit: string;
   //Duration (in milliseconds) DTMF was sent/received

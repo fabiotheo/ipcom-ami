@@ -12,8 +12,8 @@ export interface I_CoreShowChannel {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     BridgeId: string;
     Application: string;
     ApplicationData: string;

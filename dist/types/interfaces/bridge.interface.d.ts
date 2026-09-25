@@ -21,9 +21,9 @@ export interface I_BridgeEnter {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
-    SwapUniqueid: number;
+    Uniqueid: string;
+    Linkedid: string;
+    SwapUniqueid: string;
 }
 export interface I_BridgeCreate {
     Event: string;
@@ -59,9 +59,9 @@ export interface I_BridgeLeave {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
-    SwapUniqueid?: number;
+    Uniqueid: string;
+    Linkedid: string;
+    SwapUniqueid?: string;
 }
 export interface I_BridgeDestroy {
     Event: string;
@@ -118,8 +118,8 @@ export interface I_BridgeInfoChannel {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
 }
 export interface I_BridgeListComplete {
     Event: string;

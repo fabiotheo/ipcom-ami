@@ -12,8 +12,8 @@ export interface I_DialBegin {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     DestChannel: string;
     DestChannelState: number;
     DestChannelStateDesc: string;
@@ -26,8 +26,8 @@ export interface I_DialBegin {
     DestContext: string;
     DestExten: number;
     DestPriority: number;
-    DestUniqueid: number;
-    DestLinkedid: number;
+    DestUniqueid: string;
+    DestLinkedid: string;
     DialStatus: string;
 }
 export interface I_DialEnd {
@@ -44,8 +44,8 @@ export interface I_DialEnd {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     DestChannel: string;
     DestChannelState: number;
     DestChannelStateDesc: string;
@@ -58,8 +58,8 @@ export interface I_DialEnd {
     DestContext: string;
     DestExten: number;
     DestPriority: number;
-    DestUniqueid: number;
-    DestLinkedid: number;
+    DestUniqueid: string;
+    DestLinkedid: string;
     DialStatus: string;
 }
 export interface I_DialState {
@@ -76,8 +76,8 @@ export interface I_DialState {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     DestChannel: string;
     DestChannelState: number;
     DestChannelStateDesc: string;
@@ -90,8 +90,8 @@ export interface I_DialState {
     DestContext: string;
     DestExten: number;
     DestPriority: number;
-    DestUniqueid: number;
-    DestLinkedid: number;
+    DestUniqueid: string;
+    DestLinkedid: string;
     DialStatus: string;
 }
 //# sourceMappingURL=dial.interface.d.ts.map

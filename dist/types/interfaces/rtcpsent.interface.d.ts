@@ -13,8 +13,8 @@ export interface I_RTCPSent {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     To: string;
     From: string;
     SSRC: number;
@@ -48,8 +48,8 @@ export interface I_RTCPReceived {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     To: string;
     From: string;
     SSRC: number;

@@ -13,8 +13,8 @@ export interface I_HangupRequest {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527245623.556767
-  Linkedid: number; // 1527245623.556766
+  Uniqueid: string; // 1527245623.556767
+  Linkedid: string; // 1527245623.556766
 }
 
 export interface I_Hangup {
@@ -32,8 +32,8 @@ export interface I_Hangup {
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
-  Uniqueid: number; // 1527245623.556767
-  Linkedid: number; // 1527245623.556766
+  Uniqueid: string; // 1527245623.556767
+  Linkedid: string; // 1527245623.556766
 }
 
 export interface I_DualHangup {

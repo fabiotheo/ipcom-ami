@@ -777,10 +777,10 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
-    Uniqueid: number; //'1527245698.556770',  1527245675.556769
+    Uniqueid: string; //'1527245698.556770',  1527245675.556769
     //Uniqueid of the oldest channel associated with this channel.
-    Linkedid: number; //'1527245675.556769'   1527245675.556769
-    SwapUniqueid?: number;
+    Linkedid: string; //'1527245675.556769'   1527245675.556769
+    SwapUniqueid?: string;
   }
 
   export interface I_BridgeCreate {
@@ -842,10 +842,10 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
-    Uniqueid: number; //'1527245698.556770',  1527245675.556769
+    Uniqueid: string; //'1527245698.556770',  1527245675.556769
     //Uniqueid of the oldest channel associated with this channel.
-    Linkedid: number; //'1527245675.556769'   1527245675.556769
-    SwapUniqueid?: number;
+    Linkedid: string; //'1527245675.556769'   1527245675.556769
+    SwapUniqueid?: string;
   }
 
   export interface I_BridgeDestroy {
@@ -929,9 +929,9 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
-    Uniqueid: number; //'1527245698.556770',  1527245675.556769
+    Uniqueid: string; //'1527245698.556770',  1527245675.556769
     //Uniqueid of the oldest channel associated with this channel.
-    Linkedid: number; //'1527245675.556769'   1527245675.556769
+    Linkedid: string; //'1527245675.556769'   1527245675.556769
   }
 
   export interface I_BridgeListComplete {
@@ -972,8 +972,8 @@ declare namespace asterisk_ami {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     BridgeId: string;
     Application: string;
     ApplicationData: string;
@@ -1010,8 +1010,8 @@ declare namespace asterisk_ami {
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
-    Uniqueid: number; // 1528262325.580184
-    Linkedid: number; // 1528262325.580183
+    Uniqueid: string; // 1528262325.580184
+    Linkedid: string; // 1528262325.580183
 
     DestChannel: string; //'IAX2/aster-25872'
     DestChannelState: number; // 5
@@ -1025,8 +1025,8 @@ declare namespace asterisk_ami {
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
-    DestUniqueid: number; // 1528262348.580187
-    DestLinkedid: number; // 1528262325.580183'
+    DestUniqueid: string; // 1528262348.580187
+    DestLinkedid: string; // 1528262325.580183'
     DialStatus: string; //'RINGING'
   }
 
@@ -1044,8 +1044,8 @@ declare namespace asterisk_ami {
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
-    Uniqueid: number; // 1528262325.580184
-    Linkedid: number; // 1528262325.580183
+    Uniqueid: string; // 1528262325.580184
+    Linkedid: string; // 1528262325.580183
 
     DestChannel: string; //'IAX2/aster-25872'
     DestChannelState: number; // 5
@@ -1059,8 +1059,8 @@ declare namespace asterisk_ami {
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
-    DestUniqueid: number; // 1528262348.580187
-    DestLinkedid: number; // 1528262325.580183'
+    DestUniqueid: string; // 1528262348.580187
+    DestLinkedid: string; // 1528262325.580183'
     DialStatus: string; //'RINGING'
   }
 
@@ -1078,8 +1078,8 @@ declare namespace asterisk_ami {
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
-    Uniqueid: number; // 1528262325.580184
-    Linkedid: number; // 1528262325.580183
+    Uniqueid: string; // 1528262325.580184
+    Linkedid: string; // 1528262325.580183
 
     DestChannel: string; //'IAX2/aster-25872'
     DestChannelState: number; // 5
@@ -1093,8 +1093,8 @@ declare namespace asterisk_ami {
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
-    DestUniqueid: number; // 1528262348.580187
-    DestLinkedid: number; // 1528262325.580183'
+    DestUniqueid: string; // 1528262348.580187
+    DestLinkedid: string; // 1528262325.580183'
     DialStatus: string; //'RINGING'
   }
 
@@ -1115,8 +1115,8 @@ declare namespace asterisk_ami {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     //DTMF digit received or transmitted (0-9, A-E, # or *
     Digit: string;
     Direction: 'Received' | 'Sent';
@@ -1135,8 +1135,8 @@ declare namespace asterisk_ami {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     //DTMF digit received or transmitted (0-9, A-E, # or *
     Digit: string;
     //Duration (in milliseconds) DTMF was sent/received
@@ -1163,8 +1163,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527245623.556767
-    Linkedid: number; // 1527245623.556766
+    Uniqueid: string; // 1527245623.556767
+    Linkedid: string; // 1527245623.556766
   }
 
   export interface I_Hangup {
@@ -1182,8 +1182,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527245623.556767
-    Linkedid: number; // 1527245623.556766
+    Uniqueid: string; // 1527245623.556767
+    Linkedid: string; // 1527245623.556766
   }
 
   export interface I_DualHangup {
@@ -1211,8 +1211,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527247326.556790
-    Linkedid: number; // 1527247326.556790
+    Uniqueid: string; // 1527247326.556790
+    Linkedid: string; // 1527247326.556790
   }
 
   //Raised when a channel's state changes.
@@ -1231,8 +1231,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527247326.556790
-    Linkedid: number; // 1527247326.556790
+    Uniqueid: string; // 1527247326.556790
+    Linkedid: string; // 1527247326.556790
   }
 
   //Raised when a channel's connected line information is changed.
@@ -1251,8 +1251,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527247326.556790
-    Linkedid: number; // 1527247326.556790
+    Uniqueid: string; // 1527247326.556790
+    Linkedid: string; // 1527247326.556790
   }
 
   //Raised when a channel enters a new context, extension, priority.
@@ -1269,8 +1269,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
-    Uniqueid: number; // 1527247326.556790
-    Linkedid: number; // 1527247326.556790
+    Uniqueid: string; // 1527247326.556790
+    Linkedid: string; // 1527247326.556790
     // Deprecated in 12, but kept for backward compatability. Please use 'Exten' instead.
     Extension: string;
     //The application about to be executed
@@ -1293,7 +1293,7 @@ declare namespace asterisk_ami {
     Application: string;
     Data: string;
     Reason: string;
-    Uniqueid: number;
+    Uniqueid: string;
     CallerIDNum: number;
     CallerIDName: string;
   }
@@ -1525,8 +1525,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; //891*****387,
     Priority: number; //1,
-    Uniqueid: number; //1528531544.589918,
-    Linkedid: number; //1528531521.589916,
+    Uniqueid: string; //1528531544.589918,
+    Linkedid: string; //1528531521.589916,
     To: string; //'10.0.12.47:15001',
     //The address the report was received from.
     From: string; //'10.0.14.33:18539',
@@ -1578,8 +1578,8 @@ declare namespace asterisk_ami {
     Context: string; //'callcenter',
     Exten: number; //891*****387,
     Priority: number; //3,
-    Uniqueid: number; //1528532694.589938,
-    Linkedid: number; //1528532694.589938,
+    Uniqueid: string; //1528532694.589938,
+    Linkedid: string; //1528532694.589938,
     To: string; //'10.0.14.33:18539',
     //The address the report was received from.
     From: string; //'10.0.12.47:15001',
@@ -1687,8 +1687,8 @@ declare namespace asterisk_ami {
     Context: string;
     Exten: number;
     Priority: number;
-    Uniqueid: number;
-    Linkedid: number;
+    Uniqueid: string;
+    Linkedid: string;
     //The event name, as specified in the dialplan.
 
     UserEvent: string;
