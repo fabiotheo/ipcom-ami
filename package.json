@@ -20,7 +20,7 @@
 	"description": "Asterisk manager for Asterisk versions 18 and 20",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/fabiotheo/ipcom-ami.git"
+		"url": "git+https://github.com/fabiotheo/ipcom-ami.git"
 	},
 	"bugs": {
 		"url": "https://github.com/fabiotheo/ipcom-ami/issues"
@@ -40,5 +40,10 @@
 	"dependencies": {
 		"events": "^3.3.0",
 		"net": "^1.0.2"
-	}
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	]
 }
