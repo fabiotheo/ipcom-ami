@@ -7,7 +7,7 @@ export interface I_DTMFBegin {
   CallerIDName: string;
   ConnectedLineNum: number;
   ConnectedLineName: string;
-  AccountCode: number;
+  AccountCode: string;
   Context: string;
   Exten: number;
   Priority: number;
@@ -26,7 +26,7 @@ export interface I_DTMFEnd {
   CallerIDName: string;
   ConnectedLineNum: number;
   ConnectedLineName: string;
-  AccountCode: number;
+  AccountCode: string;
   Context: string;
   Exten: number;
   Priority: number;

@@ -10,7 +10,7 @@ export interface I_NewChannel {
   ConnectedLineNum: number; // null
   ConnectedLineName: string; // null',
   Language: string; //'en',
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
@@ -30,7 +30,7 @@ export interface I_NewState {
   ConnectedLineNum: number; // null
   ConnectedLineName: string; // null',
   Language: string; //'en',
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
@@ -50,7 +50,7 @@ export interface I_NewConnectedLine {
   ConnectedLineNum: number; // null
   ConnectedLineName: string; // null',
   Language: string; //'en',
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
@@ -68,7 +68,7 @@ export interface I_NewExten {
   CallerIDName: string; //'110 test',
   ConnectedLineNum: number; // null
   ConnectedLineName: string; // null',
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1

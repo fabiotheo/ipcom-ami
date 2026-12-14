@@ -9,7 +9,7 @@ export interface I_RTCPSent {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -44,7 +44,7 @@ export interface I_RTCPReceived {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;

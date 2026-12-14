@@ -88,3 +88,65 @@ test('regra do zero à esquerda continua valendo', () => {
   assert.equal(evt.CallerIDNum, '0800123456');
   assert.equal(evt.Value, 0.5);
 });
+
+/**
+ * Regressão do zero perdido no código da tag (AccountCode).
+ *
+ * Antes: `AccountCode: 1.100` chegava como o número `1.1`, que é o código de
+ * outra tag. Quem gravava `String(evt.AccountCode)` gravava a ligação na tag errada.
+ */
+
+test('AccountCode terminado em zero chega como texto, sem perder o zero', () => {
+  const codes = ['1.100', '1.10', '1.1'].map(
+    (code) => parse(['Event: Cdr', `AccountCode: ${code}`, 'Duration: 12']).AccountCode
+  );
+
+  assert.deepEqual(codes, ['1.100', '1.10', '1.1']);
+  assert.equal(new Set(codes).size, 3);
+});
+
+test('AccountCode só com dígitos chega como texto', () => {
+  const evt = parse(['Event: Cdr', 'AccountCode: 9', 'Duration: 12', 'BillableSeconds: 10']);
+
+  assert.equal(evt.AccountCode, '9');
+  assert.equal(evt.Duration, 12);
+  assert.equal(evt.BillableSeconds, 10);
+});
+
+test('AccountCode com dois pontos continua texto', () => {
+  const evt = parse(['Event: Cdr', 'AccountCode: 2.55.1']);
+
+  assert.equal(evt.AccountCode, '2.55.1');
+});
+
+test('os outros campos terminados em AccountCode também ficam como texto', () => {
+  const dial = parse(['Event: DialBegin', 'AccountCode: 1.100', 'DestAccountCode: 2.100']);
+  assert.equal(dial.AccountCode, '1.100');
+  assert.equal(dial.DestAccountCode, '2.100');
+
+  const transfer = parse([
+    'Event: BlindTransfer',
+    'TransfererAccountCode: 1.90',
+    'TransfereeAccountCode: 1.10',
+  ]);
+  assert.equal(transfer.TransfererAccountCode, '1.90');
+  assert.equal(transfer.TransfereeAccountCode, '1.10');
+
+  const changed = parse(['Event: NewAccountCode', 'AccountCode: 1.100', 'OldAccountCode: 2.100']);
+  assert.equal(changed.AccountCode, '1.100');
+  assert.equal(changed.OldAccountCode, '2.100');
+
+  const endpoint = parse(['Event: EndpointDetail', 'Accountcode: 1.100']);
+  assert.equal(endpoint.Accountcode, '1.100');
+});
+
+test('AccountCode sem valor continua como antes do conserto', () => {
+  // Campo vazio vira o número 0 em qualquer campo da biblioteca (Number('') é 0).
+  // O conserto do código de tag não mexe nisso: quem grava String(evt.AccountCode)
+  // continua gravando "0" para ligação sem tag.
+  const evt = parse(['Event: Cdr', 'AccountCode: ', 'UserField: ', 'DestAccountCode: <unknown>']);
+
+  assert.equal(evt.AccountCode, 0);
+  assert.equal(evt.UserField, 0);
+  assert.equal(evt.DestAccountCode, undefined);
+});

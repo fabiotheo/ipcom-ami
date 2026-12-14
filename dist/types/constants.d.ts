@@ -45,6 +45,7 @@ export declare const RESEND_TIMEOUT: number;
 export declare const HEARTBEAT_INTERVAL: number;
 export declare const MAX_RECONNECT_COUNT: number;
 export declare const ID_FIELD_PATTERN: RegExp;
+export declare const ACCOUNT_CODE_FIELD_PATTERN: RegExp;
 export declare const _eAMI_EVENTS: {
     CONNECT: string;
     DO_RECONNECT: string;

@@ -773,7 +773,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; //89*******53,        null
     ConnectedLineName: string; //null,
     Language: string; //'ru',
-    AccountCode: number; //'',
+    AccountCode: string; //'',
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
@@ -838,7 +838,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; //89******53,        null
     ConnectedLineName: string; //null,
     Language: string; //'ru',
-    AccountCode: number; //'',
+    AccountCode: string; //'',
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
@@ -925,7 +925,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; //89******353,        null
     ConnectedLineName: string; //null,
     Language: string; //'ru',
-    AccountCode: number; //'',
+    AccountCode: string; //'',
     Context: string; //'callcenter',         menuivr
     Exten: number; // null,
     Priority: number; // 1,                  8
@@ -968,7 +968,7 @@ declare namespace asterisk_ami {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -1006,7 +1006,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // 110
     ConnectedLineName: string; //'110 test'
     Language: string; //'en'
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
@@ -1021,7 +1021,7 @@ declare namespace asterisk_ami {
     DestConnectedLineNum: number; // 89*****4387
     DestConnectedLineName: string; // null
     DestLanguage: string; //'en'
-    DestAccountCode: number; // null
+    DestAccountCode: string; // null
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
@@ -1040,7 +1040,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // 110
     ConnectedLineName: string; //'110 test'
     Language: string; //'en'
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
@@ -1055,7 +1055,7 @@ declare namespace asterisk_ami {
     DestConnectedLineNum: number; // 89*****4387
     DestConnectedLineName: string; // null
     DestLanguage: string; //'en'
-    DestAccountCode: number; // null
+    DestAccountCode: string; // null
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
@@ -1074,7 +1074,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // 110
     ConnectedLineName: string; //'110 test'
     Language: string; //'en'
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; // 'callcenter'
     Exten: number; // 1877
     Priority: number; // 3
@@ -1089,7 +1089,7 @@ declare namespace asterisk_ami {
     DestConnectedLineNum: number; // 89*****4387
     DestConnectedLineName: string; // null
     DestLanguage: string; //'en'
-    DestAccountCode: number; // null
+    DestAccountCode: string; // null
     DestContext: string; //'callcenter'
     DestExten: number; // 1877
     DestPriority: number; // 1
@@ -1111,7 +1111,7 @@ declare namespace asterisk_ami {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -1131,7 +1131,7 @@ declare namespace asterisk_ami {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -1159,7 +1159,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // 110
     ConnectedLineName: string; //'110 test',
     Language: string; //'en',
-    AccountCode: number; // null,
+    AccountCode: string; // null,
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1178,7 +1178,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // 110
     ConnectedLineName: string; //'110 test',
     Language: string; //'en',
-    AccountCode: number; // null,
+    AccountCode: string; // null,
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1207,7 +1207,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // null
     ConnectedLineName: string; // null',
     Language: string; //'en',
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1227,7 +1227,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // null
     ConnectedLineName: string; // null',
     Language: string; //'en',
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1247,7 +1247,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; // null
     ConnectedLineName: string; // null',
     Language: string; //'en',
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1265,7 +1265,7 @@ declare namespace asterisk_ami {
     CallerIDName: string; //'110 test',
     ConnectedLineNum: number; // null
     ConnectedLineName: string; // null',
-    AccountCode: number; // null
+    AccountCode: string; // null
     Context: string; //'callcenter',
     Exten: number; // 89*****4387
     Priority: number; // 1
@@ -1521,7 +1521,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; //null,
     ConnectedLineName: string; //null,
     Language: string; //'ru',
-    AccountCode: number; //0,
+    AccountCode: string; //0,
     Context: string; //'callcenter',
     Exten: number; //891*****387,
     Priority: number; //1,
@@ -1574,7 +1574,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: number; //null,
     ConnectedLineName: string; //null,
     Language: string; //'ru',
-    AccountCode: number; //0,
+    AccountCode: string; //0,
     Context: string; //'callcenter',
     Exten: number; //891*****387,
     Priority: number; //3,
@@ -1631,7 +1631,7 @@ declare namespace asterisk_ami {
     ConnectedLineNum: string; // null
     ConnectedLineName: string; // null
     Language: string; //'ru',
-    AccountCode: number; // ,
+    AccountCode: string; // ,
     Context: string; //'menuivr',
     Exten: number; // null,
     Priority: string; // 8
@@ -1683,7 +1683,7 @@ declare namespace asterisk_ami {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;

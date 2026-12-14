@@ -37,7 +37,7 @@ export interface I_BridgeEnter {
   ConnectedLineNum: number; //89*******53,        null
   ConnectedLineName: string; //null,
   Language: string; //'ru',
-  AccountCode: number; //'',
+  AccountCode: string; //'',
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8
@@ -102,7 +102,7 @@ export interface I_BridgeLeave {
   ConnectedLineNum: number; //89******53,        null
   ConnectedLineName: string; //null,
   Language: string; //'ru',
-  AccountCode: number; //'',
+  AccountCode: string; //'',
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8
@@ -189,7 +189,7 @@ export interface I_BridgeInfoChannel {
   ConnectedLineNum: number; //89******353,        null
   ConnectedLineName: string; //null,
   Language: string; //'ru',
-  AccountCode: number; //'',
+  AccountCode: string; //'',
   Context: string; //'callcenter',         menuivr
   Exten: number; // null,
   Priority: number; // 1,                  8

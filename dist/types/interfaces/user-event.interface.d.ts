@@ -7,7 +7,7 @@ export interface I_UserEvent {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;

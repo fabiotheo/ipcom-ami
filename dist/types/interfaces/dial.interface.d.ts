@@ -8,7 +8,7 @@ export interface I_DialBegin {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -22,7 +22,7 @@ export interface I_DialBegin {
     DestConnectedLineNum: number;
     DestConnectedLineName: string;
     DestLanguage: string;
-    DestAccountCode: number;
+    DestAccountCode: string;
     DestContext: string;
     DestExten: number;
     DestPriority: number;
@@ -40,7 +40,7 @@ export interface I_DialEnd {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -54,7 +54,7 @@ export interface I_DialEnd {
     DestConnectedLineNum: number;
     DestConnectedLineName: string;
     DestLanguage: string;
-    DestAccountCode: number;
+    DestAccountCode: string;
     DestContext: string;
     DestExten: number;
     DestPriority: number;
@@ -72,7 +72,7 @@ export interface I_DialState {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -86,7 +86,7 @@ export interface I_DialState {
     DestConnectedLineNum: number;
     DestConnectedLineName: string;
     DestLanguage: string;
-    DestAccountCode: number;
+    DestAccountCode: string;
     DestContext: string;
     DestExten: number;
     DestPriority: number;

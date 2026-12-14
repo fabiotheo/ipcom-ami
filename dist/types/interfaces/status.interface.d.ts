@@ -9,7 +9,7 @@ export interface I_Status {
     ConnectedLineNum: string;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: string;

@@ -17,7 +17,7 @@ export interface I_BridgeEnter {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -55,7 +55,7 @@ export interface I_BridgeLeave {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -114,7 +114,7 @@ export interface I_BridgeInfoChannel {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;

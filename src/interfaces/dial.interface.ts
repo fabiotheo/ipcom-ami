@@ -8,7 +8,7 @@ export interface I_DialBegin {
   ConnectedLineNum: number; // 110
   ConnectedLineName: string; //'110 test'
   Language: string; //'en'
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
@@ -23,7 +23,7 @@ export interface I_DialBegin {
   DestConnectedLineNum: number; // 89*****4387
   DestConnectedLineName: string; // null
   DestLanguage: string; //'en'
-  DestAccountCode: number; // null
+  DestAccountCode: string; // null
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1
@@ -41,7 +41,7 @@ export interface I_DialEnd {
   ConnectedLineNum: number; // 110
   ConnectedLineName: string; //'110 test'
   Language: string; //'en'
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
@@ -56,7 +56,7 @@ export interface I_DialEnd {
   DestConnectedLineNum: number; // 89*****4387
   DestConnectedLineName: string; // null
   DestLanguage: string; //'en'
-  DestAccountCode: number; // null
+  DestAccountCode: string; // null
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1
@@ -74,7 +74,7 @@ export interface I_DialState {
   ConnectedLineNum: number; // 110
   ConnectedLineName: string; //'110 test'
   Language: string; //'en'
-  AccountCode: number; // null
+  AccountCode: string; // null
   Context: string; // 'callcenter'
   Exten: number; // 1877
   Priority: number; // 3
@@ -89,7 +89,7 @@ export interface I_DialState {
   DestConnectedLineNum: number; // 89*****4387
   DestConnectedLineName: string; // null
   DestLanguage: string; //'en'
-  DestAccountCode: number; // null
+  DestAccountCode: string; // null
   DestContext: string; //'callcenter'
   DestExten: number; // 1877
   DestPriority: number; // 1

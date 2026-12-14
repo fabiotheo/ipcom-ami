@@ -393,7 +393,7 @@ export type AOCS = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -427,7 +427,7 @@ export type AgentCalled = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -481,7 +481,7 @@ export type AgentCalled = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -518,7 +518,7 @@ export type AgentComplete = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -561,7 +561,7 @@ export type AgentComplete = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -602,7 +602,7 @@ export type AgentComplete = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -638,7 +638,7 @@ export type AgentConnect = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -680,7 +680,7 @@ export type AgentConnect = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -719,7 +719,7 @@ export type AgentConnect = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -753,7 +753,7 @@ export type AgentDump = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -889,7 +889,7 @@ export type AgentLogoff = BaseEvent & {
  * - `DestConnectedLineNum: number | string`
  * - `DestConnectedLineName: string`
  * - `DestLanguage: string`
- * - `DestAccountCode: number | string`
+ * - `DestAccountCode: string`
  * - `DestContext: string`
  * - `DestExten: string`
  * - `DestPriority: number`
@@ -924,7 +924,7 @@ export type AgentRingNoAnswer = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -1343,7 +1343,7 @@ export type AttendedTransfer = BaseEvent & {
   OrigTransfererConnectedLineNum: number | string;
   OrigTransfererConnectedLineName: string;
   OrigTransfererLanguage: string;
-  OrigTransfererAccountCode: number | string;
+  OrigTransfererAccountCode: string;
   OrigTransfererContext: string;
   OrigTransfererExten: number | string;
   OrigTransfererPriority: number;
@@ -1365,7 +1365,7 @@ export type AttendedTransfer = BaseEvent & {
   SecondTransfererConnectedLineNum: number | string;
   SecondTransfererConnectedLineName: string;
   SecondTransfererLanguage: string;
-  SecondTransfererAccountCode: number | string;
+  SecondTransfererAccountCode: string;
   SecondTransfererContext: string;
   SecondTransfererExten: number | string;
   SecondTransfererPriority: number;
@@ -1430,7 +1430,7 @@ export type AttendedTransfer = BaseEvent & {
   TransfereeConnectedLineNum: number | string;
   TransfereeConnectedLineName: string;
   TransfereeLanguage: string;
-  TransfereeAccountCode: number | string;
+  TransfereeAccountCode: string;
   TransfereeContext: string;
   TransfereeExten: number | string;
   TransfereePriority: number;
@@ -1442,7 +1442,7 @@ export type AttendedTransfer = BaseEvent & {
   TransferTargetCallerIDNum: string | number;
   TransferTargetCallerIDName: string;
   TransferTargetConnectedLineName: string;
-  TransferTargetAccountCode: string | number;
+  TransferTargetAccountCode: string;
   TransferTargetContext: string;
   TransferTargetExten: number | string;
   TransferTargetPriority: number;
@@ -1624,7 +1624,7 @@ export type BlindTransfer = BaseEvent & {
   TransfererConnectedLineNum: number | string;
   TransfererConnectedLineName: string;
   TransfererLanguage: string;
-  TransfererAccountCode: number | string;
+  TransfererAccountCode: string;
   TransfererContext: string;
   TransfererExten: number | string;
   TransfererPriority: number | string;
@@ -1649,7 +1649,7 @@ export type BlindTransfer = BaseEvent & {
   TransfereeConnectedLineNum: number | string;
   TransfereeConnectedLineName: string;
   TransfereeLanguage: string;
-  TransfereeAccountCode: number | string;
+  TransfereeAccountCode: string;
   TransfereeContext: string;
   TransfereeExten: number | string;
   TransfereePriority: number;
@@ -2957,7 +2957,7 @@ export type DialBegin = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -3012,7 +3012,7 @@ export type DialEnd = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;
@@ -3077,7 +3077,7 @@ export type DialState = BaseEvent & {
   DestConnectedLineNum: number | string;
   DestConnectedLineName: string;
   DestLanguage: string;
-  DestAccountCode: number | string;
+  DestAccountCode: string;
   DestContext: string;
   DestExten: string | number;
   DestPriority: number;

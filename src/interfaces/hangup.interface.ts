@@ -9,7 +9,7 @@ export interface I_HangupRequest {
   ConnectedLineNum: number; // 110
   ConnectedLineName: string; //'110 test',
   Language: string; //'en',
-  AccountCode: number; // null,
+  AccountCode: string; // null,
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1
@@ -28,7 +28,7 @@ export interface I_Hangup {
   ConnectedLineNum: number; // 110
   ConnectedLineName: string; //'110 test',
   Language: string; //'en',
-  AccountCode: number; // null,
+  AccountCode: string; // null,
   Context: string; //'callcenter',
   Exten: number; // 89*****4387
   Priority: number; // 1

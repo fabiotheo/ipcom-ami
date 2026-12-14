@@ -10,7 +10,7 @@ export interface I_Status {
   ConnectedLineNum: string; // null
   ConnectedLineName: string; // null
   Language: string; //'ru',
-  AccountCode: number; // ,
+  AccountCode: string; // ,
   Context: string; //'menuivr',
   Exten: number; // null,
   Priority: string; // 8

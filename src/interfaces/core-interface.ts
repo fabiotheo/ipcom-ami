@@ -9,7 +9,7 @@ export interface I_CoreShowChannel {
   CallerIDName: string;
   ConnectedLineNum: number;
   ConnectedLineName: string;
-  AccountCode: number;
+  AccountCode: string;
   Context: string;
   Exten: number;
   Priority: number;

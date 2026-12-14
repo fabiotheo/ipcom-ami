@@ -1,6 +1,7 @@
 import { EventEmitter } from 'node:events';
 import { Socket } from 'node:net';
 import {
+  ACCOUNT_CODE_FIELD_PATTERN,
   CRLF,
   DEFAULT_PORT,
   END,
@@ -630,7 +631,11 @@ export class eAmi {
           continue;
         }
 
-        const valueNumber = ID_FIELD_PATTERN.test(key) ? undefined : _toNumber(value);
+        // Código de tag sem valor segue a regra geral de campo vazio; só o preenchido é poupado.
+        const keepAsText =
+          ID_FIELD_PATTERN.test(key) ||
+          (ACCOUNT_CODE_FIELD_PATTERN.test(key) && value.trim() !== '');
+        const valueNumber = keepAsText ? undefined : _toNumber(value);
         if (
           valueNumber !== undefined &&
           _isFinite(valueNumber) &&

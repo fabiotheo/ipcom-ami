@@ -61,6 +61,10 @@ export const MAX_RECONNECT_COUNT: number = 10;
 // "1789678349.73730" convertido para número perde o zero do fim.
 export const ID_FIELD_PATTERN: RegExp = /(uniqueid|linkedid)$/i;
 
+// Código de tag (AccountCode, DestAccountCode, TransfererAccountCode...) fica como texto:
+// "1.100" convertido para número vira 1.1, que é o código de outra tag.
+export const ACCOUNT_CODE_FIELD_PATTERN: RegExp = /accountcode$/i;
+
 export const _eAMI_EVENTS = {
   CONNECT: 'connect',
   DO_RECONNECT: 'do_reconnect',

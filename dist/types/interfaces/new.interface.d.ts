@@ -9,7 +9,7 @@ export interface I_NewChannel {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -27,7 +27,7 @@ export interface I_NewState {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -45,7 +45,7 @@ export interface I_NewConnectedLine {
     ConnectedLineNum: number;
     ConnectedLineName: string;
     Language: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
@@ -61,7 +61,7 @@ export interface I_NewExten {
     CallerIDName: string;
     ConnectedLineNum: number;
     ConnectedLineName: string;
-    AccountCode: number;
+    AccountCode: string;
     Context: string;
     Exten: number;
     Priority: number;
