@@ -27,7 +27,7 @@ npm start
 ```
 
 **Linting and Formatting:**
-The project uses ESLint for linting and Prettier for code formatting.
+The project uses Biome for linting and Prettier for code formatting.
 
 ```bash
 # Linting
@@ -39,7 +39,7 @@ npm run format        # Format code with Prettier
 npm run format:check  # Check formatting without changes
 ```
 
-ESLint is configured with TypeScript support via `eslint.config.js` (flat config).
+Biome is configured in `biome.json` (linter only; its formatter is disabled).
 Prettier configuration is in `.prettierrc`.
 
 ## Architecture

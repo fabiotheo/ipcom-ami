@@ -9,8 +9,8 @@
 		"test": "npm run build && node --test \"__tests__/**/*.test.mjs\"",
 		"build": "node build.js",
 		"start": "node dist/esm/index.js",
-		"lint": "eslint src",
-		"lint:fix": "eslint src --fix",
+		"lint": "biome lint src",
+		"lint:fix": "biome lint --write src",
 		"format": "prettier --write src",
 		"format:check": "prettier --check src"
 	},
@@ -27,14 +27,11 @@
 	},
 	"homepage": "https://github.com/fabiotheo/ipcom-ami#readme",
 	"devDependencies": {
-		"@eslint/js": "^10.0.1",
+		"@biomejs/biome": "2.6.11",
 		"@types/node": "^25.9.13",
 		"esbuild": "^0.28.2",
-		"eslint": "^10.17.0",
-		"eslint-config-prettier": "^10.2.0",
 		"prettier": "^3.10.3",
-		"typescript": "^5.9.3",
-		"typescript-eslint": "^8.76.0"
+		"typescript": "^7.0.2"
 	},
 	"files": [
 		"dist",
